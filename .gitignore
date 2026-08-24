@@ -53,3 +53,15 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# School 21
+.vscode
+.DS_Store
+.clang-format
+temp.c
+*.gcno
+*.gcda
+*.info
+a.out
+coverage_report
+logs/
